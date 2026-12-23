@@ -1,0 +1,6 @@
+numpy
+opencv-python
+scipy
+PySide6
+rapidocr-onnxruntime
+windows-capture; sys_platform == "win32"

@@ -1,0 +1,16 @@
+{
+  "version": "2026-12-draft",
+  "verified": false,
+  "note": "克制矩阵第一层：标签级规则。victim 表示对方具备该标签，victim_lacks 表示对方缺少该标签。weight 为相对强度，未实测校准；hero_pairs 留给之后导入英雄级克制。",
+  "tag_rules": [
+    {"attacker": "强开", "victim_lacks": "位移", "weight": 0.60, "note": "开团抓无位移"},
+    {"attacker": "免控", "victim": "控制", "weight": 0.50, "note": "免控吃控制阵容"},
+    {"attacker": "消耗", "victim_lacks": "位移", "weight": 0.35, "note": "消耗压短手"},
+    {"attacker": "爆发", "victim_lacks": "前排", "weight": 0.40, "note": "爆发秒无前排阵容"},
+    {"attacker": "持续输出", "victim_lacks": "爆发", "weight": 0.30, "note": "持续输出怕被秒，反之亦然"},
+    {"attacker": "位移", "victim": "消耗", "weight": 0.30, "note": "位移贴脸消耗位"},
+    {"attacker": "回复", "victim_lacks": "爆发", "weight": 0.25, "note": "回复扛持续伤害"},
+    {"attacker": "保护", "victim": "强开", "weight": 0.35, "note": "保护反制强开"}
+  ],
+  "hero_pairs": {}
+}

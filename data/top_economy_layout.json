@@ -1,0 +1,6 @@
+{
+  "version": "2026-12-draft",
+  "verified": false,
+  "note": "顶部经济条字段框（整帧归一化 x/y/w/h）。fields 为空表示未校准，TopEconomyRecognizer 整体关闭。标定时打开对局截一张图，框住顶部中间的经济差数字。",
+  "fields": {}
+}

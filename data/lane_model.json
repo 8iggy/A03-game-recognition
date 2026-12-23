@@ -1,0 +1,13 @@
+{
+  "version": "2026-12-draft",
+  "verified": false,
+  "note": "兵线时间模型。数值为常见版本，未用真实录像校准；改这里即可整体调整，不用改代码。",
+  "first_spawn": 30.0,
+  "wave_period": 30.0,
+  "to_river": 22.0,
+  "to_enemy_half": 40.0,
+  "clear": 58.0,
+  "lane_offset": {
+    "中路": -4.0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": "2026-12-draft",
+  "verified": false,
+  "note": "针对性出装用的装备骨架，只列了常见防装/功能装。vs 字段对应英雄标签或伤害类型；数值和克制强弱需要实测校准。",
+  "items": [
+    {"name": "不祥征兆", "tags": ["物防", "减速"], "vs": ["普攻", "突进"], "damage": "physical"},
+    {"name": "极寒风暴", "tags": ["物防", "冷却", "减速"], "vs": ["普攻", "持续输出"], "damage": "physical"},
+    {"name": "反伤刺甲", "tags": ["物防", "反伤"], "vs": ["普攻", "持续输出"], "damage": "physical"},
+    {"name": "冰痕之握", "tags": ["物防", "减速"], "vs": ["突进"], "damage": "physical"},
+    {"name": "魔女斗篷", "tags": ["法防", "护盾"], "vs": ["法术爆发", "消耗"], "damage": "magic"},
+    {"name": "不死鸟之眼", "tags": ["法防", "回复"], "vs": ["法术消耗"], "damage": "magic"},
+    {"name": "制裁之刃", "tags": ["物攻", "减疗"], "vs": ["回复"], "damage": "physical"},
+    {"name": "梦魇之牙", "tags": ["法强", "减疗"], "vs": ["回复"], "damage": "magic"},
+    {"name": "名刀·司命", "tags": ["保命"], "vs": ["爆发", "强开"], "damage": "physical"},
+    {"name": "辉月", "tags": ["保命"], "vs": ["爆发", "强开"], "damage": "magic"},
+    {"name": "纯净苍穹", "tags": ["免伤"], "vs": ["爆发"], "damage": "physical"}
+  ]
+}

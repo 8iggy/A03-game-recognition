@@ -1,0 +1,8 @@
+{
+  "version": "2026-12-draft",
+  "source": "placeholder",
+  "verified": false,
+  "note": "全服 ban 率 / 选择率，需从营地或官方数据导入（tools/import_stats.py）。为空时 BP 推断直接返回「信号不足」，不硬编。",
+  "bans": {},
+  "picks": {}
+}

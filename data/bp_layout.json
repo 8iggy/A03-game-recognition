@@ -1,0 +1,26 @@
+{
+  "version": "2026-12-draft",
+  "verified": false,
+  "note": "BP 界面槽位（整帧归一化）。x/y/w/h 是英雄名文字带，不是头像框。版式随版本/分辨率变化，需用真实截图在校准工具里调整。",
+  "bans_per_side": 4,
+  "slots": [
+    {"side": "blue", "kind": "ban", "index": 0, "x": 0.10, "y": 0.070, "w": 0.10, "h": 0.045},
+    {"side": "blue", "kind": "ban", "index": 1, "x": 0.22, "y": 0.070, "w": 0.10, "h": 0.045},
+    {"side": "blue", "kind": "ban", "index": 2, "x": 0.34, "y": 0.070, "w": 0.10, "h": 0.045},
+    {"side": "blue", "kind": "ban", "index": 3, "x": 0.46, "y": 0.070, "w": 0.10, "h": 0.045},
+    {"side": "red", "kind": "ban", "index": 0, "x": 0.44, "y": 0.190, "w": 0.10, "h": 0.045},
+    {"side": "red", "kind": "ban", "index": 1, "x": 0.56, "y": 0.190, "w": 0.10, "h": 0.045},
+    {"side": "red", "kind": "ban", "index": 2, "x": 0.68, "y": 0.190, "w": 0.10, "h": 0.045},
+    {"side": "red", "kind": "ban", "index": 3, "x": 0.80, "y": 0.190, "w": 0.10, "h": 0.045},
+    {"side": "blue", "kind": "pick", "index": 0, "x": 0.08, "y": 0.520, "w": 0.10, "h": 0.045},
+    {"side": "blue", "kind": "pick", "index": 1, "x": 0.20, "y": 0.520, "w": 0.10, "h": 0.045},
+    {"side": "blue", "kind": "pick", "index": 2, "x": 0.32, "y": 0.520, "w": 0.10, "h": 0.045},
+    {"side": "blue", "kind": "pick", "index": 3, "x": 0.44, "y": 0.520, "w": 0.10, "h": 0.045},
+    {"side": "blue", "kind": "pick", "index": 4, "x": 0.56, "y": 0.520, "w": 0.10, "h": 0.045},
+    {"side": "red", "kind": "pick", "index": 0, "x": 0.08, "y": 0.760, "w": 0.10, "h": 0.045},
+    {"side": "red", "kind": "pick", "index": 1, "x": 0.20, "y": 0.760, "w": 0.10, "h": 0.045},
+    {"side": "red", "kind": "pick", "index": 2, "x": 0.32, "y": 0.760, "w": 0.10, "h": 0.045},
+    {"side": "red", "kind": "pick", "index": 3, "x": 0.44, "y": 0.760, "w": 0.10, "h": 0.045},
+    {"side": "red", "kind": "pick", "index": 4, "x": 0.56, "y": 0.760, "w": 0.10, "h": 0.045}
+  ]
+}
